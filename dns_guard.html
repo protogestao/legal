@@ -1,492 +1,262 @@
 <!DOCTYPE html>
 <html lang="pt-BR">
+
 <head>
-<meta charset="utf-8">
-<meta name="viewport" content="width=device-width, initial-scale=1">
-<meta name="robots" content="index, follow">
-<meta name="description" content="Termos de Uso e Política de Privacidade do aplicativo DNS Guard — bloqueador DNS e monitor de atividade de rede para Android.">
-<title>DNS Guard — Termos de Uso e Política de Privacidade</title>
-<style>
-  :root {
-    --bg: #f6f8fb;
-    --surface: #ffffff;
-    --text: #16202b;
-    --muted: #556577;
-    --line: #dde5ee;
-    --accent: #0b5cad;
-    --accent-soft: #eaf2fb;
-    --warn-bg: #fff8e6;
-    --warn-line: #e5b64b;
-    --radius: 14px;
-    --max: 900px;
-  }
-  * { box-sizing: border-box; }
-  html { scroll-behavior: smooth; }
-  body {
-    margin: 0;
-    background: var(--bg);
-    color: var(--text);
-    font-family: -apple-system, BlinkMacSystemFont, "Segoe UI", Roboto, "Helvetica Neue", Arial, sans-serif;
-    line-height: 1.65;
-    font-size: 16px;
-  }
-  a { color: var(--accent); text-decoration-thickness: 1px; text-underline-offset: 2px; }
-  a:hover { text-decoration-thickness: 2px; }
-  .wrap { max-width: var(--max); margin: 0 auto; padding: 24px 18px 72px; }
-  header.hero {
-    background: linear-gradient(135deg, #072b4a 0%, #0b5cad 100%);
-    color: #fff;
-    padding: 40px 18px 32px;
-  }
-  header.hero .wrap { padding: 0 18px; }
-  .hero-badge {
-    display: inline-block;
-    font-size: 12px;
-    letter-spacing: .08em;
-    text-transform: uppercase;
-    background: rgba(255,255,255,.14);
-    border: 1px solid rgba(255,255,255,.3);
-    border-radius: 999px;
-    padding: 4px 12px;
-    margin-bottom: 14px;
-  }
-  h1 { font-size: clamp(1.6rem, 4vw, 2.2rem); line-height: 1.25; margin: 0 0 10px; }
-  .hero p { margin: 0; color: #d6e6f7; max-width: 640px; }
-  .meta {
-    display: flex;
-    flex-wrap: wrap;
-    gap: 8px 22px;
-    margin-top: 18px;
-    font-size: 13px;
-    color: #c8ddf2;
-  }
-  nav.toc {
-    background: var(--surface);
-    border: 1px solid var(--line);
-    border-radius: var(--radius);
-    padding: 18px 20px;
-    margin: 26px 0;
-  }
-  nav.toc strong { display: block; margin-bottom: 8px; font-size: 14px; text-transform: uppercase; letter-spacing: .05em; color: var(--muted); }
-  nav.toc ol { margin: 0; padding-left: 20px; columns: 2; column-gap: 28px; }
-  nav.toc li { margin: 3px 0; break-inside: avoid; }
-  @media (max-width: 620px) { nav.toc ol { columns: 1; } }
-  section.doc {
-    background: var(--surface);
-    border: 1px solid var(--line);
-    border-radius: var(--radius);
-    padding: 26px 26px 10px;
-    margin: 22px 0;
-  }
-  @media (max-width: 620px) { section.doc { padding: 20px 18px 6px; } }
-  h2 {
-    font-size: 1.35rem;
-    margin: 0 0 6px;
-    padding-bottom: 10px;
-    border-bottom: 2px solid var(--accent-soft);
-  }
-  h2 .num { color: var(--accent); margin-right: 8px; }
-  h3 { font-size: 1.05rem; margin: 26px 0 8px; }
-  p { margin: 10px 0; }
-  ul, ol { margin: 10px 0; padding-left: 22px; }
-  li { margin: 5px 0; }
-  .lead { color: var(--muted); font-size: 15px; }
-  .callout {
-    border-left: 4px solid var(--accent);
-    background: var(--accent-soft);
-    border-radius: 8px;
-    padding: 12px 16px;
-    margin: 16px 0;
-    font-size: 15px;
-  }
-  .callout.warn {
-    border-left-color: var(--warn-line);
-    background: var(--warn-bg);
-  }
-  .placeholder {
-    background: #fff;
-    border: 1px dashed #b9a04a;
-    border-radius: 8px;
-    padding: 12px 16px;
-    margin: 16px 0;
-    font-size: 14px;
-  }
-  .placeholder code { background: #f3ecd8; padding: 1px 5px; border-radius: 4px; }
-  table { width: 100%; border-collapse: collapse; margin: 14px 0; font-size: 14.5px; }
-  th, td { text-align: left; vertical-align: top; padding: 10px 12px; border: 1px solid var(--line); }
-  th { background: #f2f6fb; font-weight: 600; }
-  .yes { color: #1b7a3d; font-weight: 600; }
-  .no { color: #a3282c; font-weight: 600; }
-  footer {
-    max-width: var(--max);
-    margin: 0 auto;
-    padding: 28px 18px 64px;
-    color: var(--muted);
-    font-size: 13px;
-    text-align: center;
-  }
-  .top { text-align: right; font-size: 13px; margin-top: 18px; }
-  .top a { text-decoration: none; }
-  @media print {
-    body { background: #fff; }
-    header.hero { background: #fff; color: #000; }
-    .hero p, .meta { color: #333; }
-    nav.toc { display: none; }
-    section.doc { border: none; padding: 0; }
-    a { color: #000; }
-  }
-</style>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Termos de Uso e Política de Privacidade - DNS Guard</title>
+    <style>
+        :root {
+            --bg-color: #f4f6f8;
+            --container-bg: #ffffff;
+            --text-color: #334155;
+            --title-color: #1e293b;
+            --accent-blue: #3b82f6;
+            --light-blue: #eff6ff;
+            --border-color: #e2e8f0;
+            --text-muted: #64748b;
+        }
+
+        * { box-sizing: border-box; }
+
+        body {
+            font-family: "Segoe UI", Tahoma, Geneva, Verdana, sans-serif;
+            background: var(--bg-color);
+            color: var(--text-color);
+            line-height: 1.65;
+            margin: 0;
+            padding: 40px 20px;
+        }
+
+        .container {
+            max-width: 850px;
+            width: 100%;
+            margin: 0 auto;
+            background: var(--container-bg);
+            padding: 40px;
+            border-radius: 8px;
+            box-shadow: 0 4px 12px rgba(0, 0, 0, .05);
+        }
+
+        h1 {
+            color: var(--title-color);
+            text-align: center;
+            font-size: 24pt;
+            margin: 0 0 5px;
+        }
+
+        .subtitle {
+            color: var(--text-muted);
+            text-align: center;
+            font-size: 11pt;
+            margin-bottom: 32px;
+        }
+
+        h2 {
+            color: var(--title-color);
+            font-size: 16pt;
+            border-bottom: 2px solid var(--border-color);
+            padding-bottom: 8px;
+            margin: 36px 0 18px;
+        }
+
+        h3 {
+            color: var(--title-color);
+            font-size: 12pt;
+            margin: 24px 0 8px;
+        }
+
+        p, li { font-size: 10.5pt; }
+        p { margin: 0 0 14px; text-align: justify; }
+        ul { margin: 0 0 15px; padding-left: 22px; }
+        li { margin-bottom: 8px; }
+
+        .date {
+            color: var(--text-muted);
+            font-size: 9.5pt;
+            font-style: italic;
+            margin-bottom: 18px;
+        }
+
+        .notice {
+            background: var(--light-blue);
+            border-left: 4px solid var(--accent-blue);
+            border-radius: 4px;
+            padding: 18px;
+            margin: 22px 0;
+        }
+
+        .notice p { color: #1e3a8a; font-weight: 500; margin: 0; }
+
+        footer {
+            border-top: 1px solid var(--border-color);
+            margin-top: 48px;
+            padding-top: 18px;
+            color: var(--text-muted);
+            font-size: 9pt;
+            text-align: center;
+        }
+
+        footer p { text-align: center; font-size: 9pt; margin-bottom: 5px; }
+
+        @media (max-width: 640px) {
+            body { padding: 16px 10px; }
+            .container { padding: 24px 18px; }
+            h1 { font-size: 20pt; }
+        }
+    </style>
 </head>
+
 <body>
+    <main class="container">
+        <h1><span data-software-label></span></h1>
+        <div class="subtitle">Termos de Uso e Política de Privacidade</div>
 
-<header class="hero" id="topo">
-  <div class="wrap">
-    <span class="hero-badge">Documento legal</span>
-    <h1>Termos de Uso e Política de Privacidade<br>DNS Guard</h1>
-    <p>Aplicativo Android de bloqueio de anúncios e rastreamento baseado em DNS, com histórico local de atividade de rede e VPN local.</p>
-    <div class="meta">
-      <span><strong>Versão:</strong> 1.0</span>
-      <span><strong>Vigência:</strong> 12 de dezembro de 2026</span>
-      <span><strong>Idioma:</strong> Português (Brasil)</span>
-    </div>
-  </div>
-</header>
+        <h2>Informações gerais</h2>
+        <div class="date">Última atualização: 12 de dezembro de 2026</div>
 
-<div class="wrap">
+        <div class="notice">
+            <p>Ao instalar ou utilizar o DNS Guard, você declara que leu, compreendeu e aceita estes Termos de Uso e esta Política de Privacidade.</p>
+        </div>
 
-  <div class="placeholder">
-    <strong>Preencha antes de publicar na Google Play:</strong>
-    <ul style="margin-bottom:0">
-      <li>Desenvolvedor / responsável legal: <code>[NOME COMPLETO OU RAZÃO SOCIAL]</code></li>
-      <li>CPF/CNPJ (quando exigido): <code>[CPF OU CNPJ]</code></li>
-      <li>Cidade/UF: <code>[CIDADE/UF]</code></li>
-      <li>E-mail de contato e privacidade: <code>[E-MAIL DE CONTATO]</code></li>
-    </ul>
-    Substitua todos os campos entre colchetes. O e-mail informado será o canal oficial para exercício de direitos previstos na LGPD e deve ser o mesmo cadastrado na Google Play Console.
-  </div>
+        <h3>1. Quem somos e qual é o objeto</h3>
+        <p>O DNS Guard é um aplicativo para Android que realiza bloqueio de anúncios e rastreamento baseado em DNS, com dashboard, histórico local de atividade, regras, cache e VPN local. O aplicativo utiliza a API <code>VpnService</code> do próprio sistema para criar uma VPN restrita às consultas DNS, sem necessidade de root e sem servidor remoto mantido pelo desenvolvedor.</p>
+        <p>Estes termos regulam a instalação, o acesso e o uso do aplicativo, bem como o tratamento de dados pessoais relacionado ao seu funcionamento. O aplicativo é fornecido para uso pessoal e lícito, conforme as funcionalidades disponibilizadas na versão instalada.</p>
 
-  <nav class="toc" aria-label="Índice">
-    <strong>Índice</strong>
-    <ol>
-      <li><a href="#identificacao">Identificação</a></li>
-      <li><a href="#aceitacao">Aceitação dos Termos</a></li>
-      <li><a href="#descricao">Descrição do aplicativo</a></li>
-      <li><a href="#licenca">Licença de uso</a></li>
-      <li><a href="#uso-adequado">Uso adequado e condutas proibidas</a></li>
-      <li><a href="#limitacoes">Limitações técnicas e ausência de garantia</a></li>
-      <li><a href="#responsabilidade">Limitação de responsabilidade</a></li>
-      <li><a href="#terceiros">Serviços e conteúdos de terceiros</a></li>
-      <li><a href="#propriedade">Propriedade intelectual</a></li>
-      <li><a href="#privacidade">Política de Privacidade</a></li>
-      <li><a href="#dados">Quais dados o app trata</a></li>
-      <li><a href="#nao-coletamos">O que não coletamos</a></li>
-      <li><a href="#vpn">Permissão de VPN e notificações</a></li>
-      <li><a href="#lgpd">LGPD: bases legais e direitos</a></li>
-      <li><a href="#seguranca">Segurança e retenção</a></li>
-      <li><a href="#compartilhamento">Compartilhamento e transferência internacional</a></li>
-      <li><a href="#menores">Crianças e adolescentes</a></li>
-      <li><a href="#alteracoes">Alterações destes documentos</a></li>
-      <li><a href="#foro">Legislação e foro</a></li>
-      <li><a href="#contato">Contato</a></li>
-    </ol>
-  </nav>
+        <h3>2. Aceitação, capacidade e atualizações</h3>
+        <p>A aceitação ocorre no momento da instalação ou do primeiro uso do aplicativo. Caso não concorde com estes termos, o usuário não deve instalar ou utilizar o DNS Guard e deverá desinstalá-lo. O usuário declara ser maior de 18 (dezoito) anos e plenamente capaz. Menores de 18 anos somente poderão utilizar o aplicativo com autorização e supervisão dos responsáveis legais.</p>
+        <p>O aplicativo poderá receber atualizações, correções, melhorias, alterações de interface e descontinuação de funcionalidades. A versão vigente destes termos ficará disponível nesta página, com indicação da data de atualização.</p>
 
-  <!-- ============================ TERMOS DE USO ============================ -->
-  <section class="doc" id="identificacao">
-    <h2><span class="num">1.</span>Identificação</h2>
-    <p>Este documento reúne os <strong>Termos de Uso</strong> e a <strong>Política de Privacidade</strong> do aplicativo <strong>DNS Guard</strong> (nome do pacote <code>com.proto.dns_guard</code>), doravante “Aplicativo”, disponibilizado para dispositivos Android.</p>
-    <p>O Aplicativo é disponibilizado por <strong>[NOME COMPLETO OU RAZÃO SOCIAL]</strong>, inscrito(a) no CPF/CNPJ sob nº <strong>[CPF OU CNPJ]</strong>, com sede/domicílio em <strong>[CIDADE/UF]</strong>, doravante “Desenvolvedor”, “nós” ou “nosso”.</p>
-    <p>Canal oficial de contato, suporte e privacidade: <strong>[E-MAIL DE CONTATO]</strong>.</p>
-    <div class="callout">
-      Ao instalar, acessar ou utilizar o Aplicativo, você (“Usuário”) declara que leu, compreendeu e concorda integralmente com estes Termos de Uso e com a Política de Privacidade. Caso não concorde, não instale ou não utilize o Aplicativo e desinstale-o.
-    </div>
-  </section>
+        <h3>3. Descrição e escopo real do aplicativo</h3>
+        <p>O DNS Guard filtra consultas DNS. Ele não descriptografa HTTPS, não inspeciona o conteúdo de páginas, não intercepta DoH ou DoT de outros aplicativos, não captura conexões por IP direto e não mede a totalidade do tráfego de internet. O tráfego comum do dispositivo não é tunelado nem encaminhado ao desenvolvedor.</p>
+        <p>As consultas DNS permitidas são encaminhadas ao servidor DNS escolhido pelo usuário, que pode utilizar DNS over HTTPS. O bloqueio de anúncios e rastreadores é realizado em regime de melhor esforço (<em>best-effort</em>), como em qualquer bloqueador DNS, e pode apresentar falsos positivos ou falsos negativos.</p>
+        <div class="notice">
+            <p>O DNS Guard não é um antivírus, firewall, controle parental ou solução profissional de segurança. Ele não substitui orientação técnica especializada e não garante o bloqueio completo de anúncios, rastreadores ou conteúdos indesejados.</p>
+        </div>
 
-  <section class="doc" id="aceitacao">
-    <h2><span class="num">2.</span>Aceitação dos Termos</h2>
-    <p>A aceitação ocorre no momento da instalação ou do primeiro uso do Aplicativo. Estes Termos aplicam-se a todas as versões distribuídas pelo Desenvolvedor, inclusive por meio da Google Play Store.</p>
-    <p>O Aplicativo é fornecido gratuitamente, salvo indicação em contrário na loja de aplicativos. Eventuais recursos pagos, assinaturas ou doações, se existirem, serão regidos por condições adicionais exibidas no momento da contratação.</p>
-    <p>O Usuário declara ser maior de 18 (dezoito) anos e plenamente capaz. Menores de 18 anos somente poderão utilizar o Aplicativo com autorização e supervisão de seus responsáveis legais.</p>
-  </section>
+        <h3>4. Licença de uso</h3>
+        <p>O desenvolvedor concede ao usuário uma licença pessoal, limitada, revogável, não exclusiva, não transferível e não sublicenciável para instalar e utilizar o aplicativo em dispositivos de sua titularidade ou sob sua legítima posse, exclusivamente para fins pessoais e lícitos, observados estes termos.</p>
+        <p>Esta licença não transfere qualquer direito de propriedade sobre o aplicativo, seu código, marca, layout ou conteúdo. É vedado copiar, modificar, adaptar, traduzir, descompilar, realizar engenharia reversa, distribuir, vender, alugar, sublicenciar ou criar obras derivadas, exceto nos limites permitidos por lei.</p>
 
-  <section class="doc" id="descricao">
-    <h2><span class="num">3.</span>Descrição do aplicativo</h2>
-    <p>O DNS Guard é um aplicativo de <strong>filtragem de consultas DNS</strong> para Android. Ele utiliza a API <code>VpnService</code> do próprio sistema para criar uma VPN <strong>local e restrita às consultas DNS</strong>, sem servidor remoto do Desenvolvedor e sem necessidade de root. O tráfego comum do dispositivo não é tunelado nem encaminhado para nós.</p>
-    <p>Entre as funcionalidades estão:</p>
-    <ul>
-      <li>interceptação local de consultas DNS de outros aplicativos;</li>
-      <li>bloqueio de domínios por listas de regras (bloqueio best-effort);</li>
-      <li>cache DNS local e encaminhamento de consultas permitidas a um servidor DNS de escolha do Usuário (por padrão, DNS over HTTPS);</li>
-      <li>dashboard, histórico local de atividade, métricas e diagnóstico;</li>
-      <li>importação de listas locais ou por URL fornecida pelo Usuário.</li>
-    </ul>
-    <div class="callout warn">
-      <strong>Escopo real:</strong> o Aplicativo filtra DNS. Ele <strong>não descriptografa HTTPS</strong>, não inspeciona o conteúdo de páginas, não bloqueia todo e qualquer anúncio ou rastreador, não intercepta DoH/DoT de outros aplicativos, não captura conexões por IP direto e não mede a totalidade do tráfego de internet. O bloqueio é <strong>best-effort</strong> e pode apresentar falsos positivos ou falsos negativos.
-    </div>
-  </section>
+        <h3>5. Uso permitido e condutas proibidas</h3>
+        <p>O usuário compromete-se a utilizar o aplicativo em conformidade com a legislação brasileira e com os termos da Google Play Store. É expressamente proibido:</p>
+        <ul>
+            <li>utilizar o aplicativo para praticar ilícitos, fraudes, abuso de direito ou violação de direitos de terceiros;</li>
+            <li>utilizar o aplicativo para contornar controles parentais, medidas de segurança, bloqueios legais ou determinações judiciais;</li>
+            <li>utilizar o aplicativo para acessar, distribuir ou promover conteúdo ilegal, incluindo pirataria, malware ou material que viole direitos autorais;</li>
+            <li>interferir no funcionamento do aplicativo, explorar falhas, automatizar ataques ou sobrecarregar serviços de terceiros por meio dele;</li>
+            <li>utilizar o aplicativo de modo a violar a privacidade, a imagem ou a honra de terceiros;</li>
+            <li>reproduzir, redistribuir ou comercializar o aplicativo sem autorização escrita do desenvolvedor.</li>
+        </ul>
+        <p>O descumprimento autoriza a suspensão ou o encerramento do acesso, sem prejuízo das medidas legais cabíveis. O usuário é o único responsável pelo uso que faz do aplicativo e pelas consequências dele decorrentes.</p>
 
-  <section class="doc" id="licenca">
-    <h2><span class="num">4.</span>Licença de uso</h2>
-    <p>O Desenvolvedor concede ao Usuário uma licença <strong>pessoal, limitada, revogável, não exclusiva, não transferível e não sublicenciável</strong> para instalar e utilizar o Aplicativo em dispositivos de sua titularidade ou sob sua legítima posse, exclusivamente para fins pessoais e lícitos, observados estes Termos.</p>
-    <p>Esta licença não transfere qualquer direito de propriedade sobre o Aplicativo, seu código, marca, layout ou conteúdo. É vedado:</p>
-    <ul>
-      <li>copiar, modificar, adaptar, traduzir, descompilar, realizar engenharia reversa ou criar obras derivadas, exceto nos limites permitidos por lei;</li>
-      <li>distribuir, vender, alugar, sublicenciar ou disponibilizar o Aplicativo a terceiros;</li>
-      <li>remover avisos de direitos autorais, marcas ou avisos legais;</li>
-      <li>utilizar o Aplicativo para desenvolver produto concorrente a partir de seu código, salvo se o código-fonte for licenciado de forma aberta e os termos da respectiva licença permitirem.</li>
-    </ul>
-  </section>
+        <h3>6. Gratuidade, disponibilidade e alterações do serviço</h3>
+        <p>O DNS Guard é disponibilizado gratuitamente, salvo indicação em contrário na loja de aplicativos. A gratuidade não representa promessa de manutenção permanente, direito adquirido ou garantia de que o aplicativo continuará gratuito ou de que todas as funcionalidades permanecerão disponíveis.</p>
+        <p>O aplicativo poderá receber atualizações, correções e melhorias a critério exclusivo do desenvolvedor, sem obrigação de continuidade, de suporte a versões antigas ou de manutenção de funcionalidades específicas. Serão adotadas medidas razoáveis para preservar a continuidade, mas não é possível garantir funcionamento ininterrupto, especialmente em situações de manutenção, falhas do dispositivo, indisponibilidade de internet, força maior ou incidentes de segurança.</p>
 
-  <section class="doc" id="uso-adequado">
-    <h2><span class="num">5.</span>Uso adequado e condutas proibidas</h2>
-    <p>O Usuário compromete-se a utilizar o Aplicativo em conformidade com a legislação brasileira e com os termos da Google Play Store. É expressamente proibido:</p>
-    <ul>
-      <li>utilizar o Aplicativo para praticar ilícitos, fraudes, abuso de direito ou violação de direitos de terceiros;</li>
-      <li>utilizar o Aplicativo para contornar controles parentais, medidas de segurança, bloqueios legais ou determinações judiciais;</li>
-      <li>utilizar o Aplicativo para acessar, distribuir ou promover conteúdo ilegal, incluindo material de abuso sexual infantil, pirataria, malware ou conteúdo que viole direitos autorais;</li>
-      <li>interferir no funcionamento do Aplicativo, explorar falhas, automatizar ataques ou sobrecarregar serviços de terceiros por meio dele;</li>
-      <li>utilizar o Aplicativo de modo a violar a privacidade, a imagem ou a honra de terceiros;</li>
-      <li>reproduzir, redistribuir ou comercializar o Aplicativo sem autorização escrita do Desenvolvedor.</li>
-    </ul>
-    <p>O descumprimento autoriza a suspensão ou o encerramento do acesso, sem prejuízo das medidas legais cabíveis. O Usuário é o único responsável pelo uso que faz do Aplicativo e pelas consequências dele decorrentes.</p>
-  </section>
+        <h3>7. Limitações técnicas e ausência de garantia</h3>
+        <p>O aplicativo é fornecido “no estado em que se encontra” e “conforme disponível”. Na máxima extensão permitida pela legislação aplicável, o desenvolvedor não garante que:</p>
+        <ul>
+            <li>o aplicativo funcione de forma ininterrupta, livre de erros, falhas ou vulnerabilidades;</li>
+            <li>o bloqueio de anúncios e rastreadores seja completo, permanente ou imune a contornos;</li>
+            <li>o aplicativo seja compatível com todos os dispositivos, versões do Android, operadoras, redes ou aplicativos de terceiros;</li>
+            <li>listas de bloqueio de terceiros estejam corretas, atualizadas ou adequadas a um uso específico;</li>
+            <li>o aplicativo substitua soluções profissionais de segurança, antivírus, firewall ou controle parental.</li>
+        </ul>
+        <p>O aplicativo pode interferir no funcionamento de outros aplicativos, serviços, jogos, bancos, redes corporativas ou conexões que dependam de domínios bloqueados. O usuário é responsável por configurar listas, exceções e servidor DNS adequados ao seu uso, bem como por desativar a proteção quando necessário.</p>
 
-  <section class="doc" id="limitacoes">
-    <h2><span class="num">6.</span>Limitações técnicas e ausência de garantia</h2>
-    <p>O Aplicativo é fornecido <strong>“no estado em que se encontra”</strong> e <strong>“conforme disponível”</strong>. Na máxima extensão permitida pela legislação aplicável, o Desenvolvedor não garante que:</p>
-    <ul>
-      <li>o Aplicativo funcione de forma ininterrupta, livre de erros, falhas ou vulnerabilidades;</li>
-      <li>o bloqueio de anúncios e rastreadores seja completo, permanente ou imune a contornos;</li>
-      <li>o Aplicativo seja compatível com todos os dispositivos, versões do Android, operadoras, redes ou aplicativos de terceiros;</li>
-      <li>listas de bloqueio de terceiros estejam corretas, atualizadas ou adequadas a um uso específico;</li>
-      <li>o Aplicativo substitua soluções profissionais de segurança, antivírus, firewall ou controle parental.</li>
-    </ul>
-    <p>Atualizações, correções e melhorias podem ser disponibilizadas a critério exclusivo do Desenvolvedor, sem obrigação de continuidade, de suporte a versões antigas ou de manutenção de funcionalidades específicas.</p>
-    <div class="callout warn">
-      O Aplicativo pode interferir no funcionamento de outros aplicativos, serviços, jogos, bancos, redes corporativas ou conexões que dependam de domínios bloqueados. O Usuário é responsável por configurar listas, exceções (allowlist) e servidor DNS adequados ao seu uso, bem como por desativar a proteção quando necessário.
-    </div>
-  </section>
+        <h3>8. Limitação de responsabilidade</h3>
+        <p>Na máxima extensão permitida pela legislação aplicável, o desenvolvedor não será responsável por danos diretos, indiretos, incidentais, especiais, punitivos ou consequenciais decorrentes de ou relacionados a:</p>
+        <ul>
+            <li>uso ou impossibilidade de uso do aplicativo;</li>
+            <li>bloqueio indevido ou não bloqueio de domínios, anúncios ou rastreadores;</li>
+            <li>perda de dados, lucros cessantes, interrupção de negócios ou falhas de conectividade;</li>
+            <li>conteúdo, conduta ou serviços de terceiros, inclusive servidores DNS, provedores de internet, listas de bloqueio e lojas de aplicativos;</li>
+            <li>acesso não autorizado ao dispositivo do usuário decorrente de falha do próprio sistema, malware, engenharia social ou uso indevido de credenciais;</li>
+            <li>decisões tomadas pelo usuário com base em informações, métricas ou diagnósticos exibidos pelo aplicativo.</li>
+        </ul>
+        <p>O usuário é integralmente responsável pela forma como utiliza o aplicativo, pelas configurações que adota e pelas consequências de suas escolhas, inclusive em ambientes corporativos, escolares ou de terceiros.</p>
+        <div class="notice">
+            <p>Nenhuma cláusula destes termos tem por objetivo excluir, reduzir ou renunciar a direitos irrenunciáveis previstos no Código de Defesa do Consumidor ou em qualquer outra norma de ordem pública. Cláusulas consideradas abusivas ou nulas serão interpretadas de forma a preservar a validade do restante do documento e os direitos legais do usuário.</p>
+        </div>
 
-  <section class="doc" id="responsabilidade">
-    <h2><span class="num">7.</span>Limitação de responsabilidade</h2>
-    <p>Na máxima extensão permitida pela legislação aplicável, o Desenvolvedor <strong>não será responsável</strong> por danos diretos, indiretos, incidentais, especiais, punitivos ou consequenciais decorrentes de ou relacionados a:</p>
-    <ul>
-      <li>uso ou impossibilidade de uso do Aplicativo;</li>
-      <li>bloqueio indevido ou não bloqueio de domínios, anúncios ou rastreadores;</li>
-      <li>perda de dados, lucros cessantes, interrupção de negócios ou falhas de conectividade;</li>
-      <li>conteúdo, conduta ou serviços de terceiros, inclusive servidores DNS, provedores de internet, listas de bloqueio e lojas de aplicativos;</li>
-      <li>acesso não autorizado ao dispositivo do Usuário decorrente de falha do próprio sistema, malware, engenharia social ou uso indevido de credenciais;</li>
-      <li>decisões tomadas pelo Usuário com base em informações, métricas ou diagnósticos exibidos pelo Aplicativo.</li>
-    </ul>
-    <p>O Usuário é integralmente responsável pela forma como utiliza o Aplicativo, pelas configurações que adota e pelas consequências de suas escolhas, inclusive em ambientes corporativos, escolares ou de terceiros.</p>
-    <div class="callout">
-      <strong>Direitos do consumidor:</strong> nenhuma cláusula destes Termos tem por objetivo excluir, reduzir ou renunciar a direitos irrenunciáveis previstos no Código de Defesa do Consumidor (Lei nº 8.078/1990) ou em qualquer outra norma de ordem pública. Cláusulas consideradas abusivas ou nulas serão interpretadas de forma a preservar a validade do restante do documento e os direitos legais do Usuário.
-    </div>
-  </section>
+        <h3>9. Serviços e conteúdos de terceiros</h3>
+        <p>O aplicativo pode interagir com serviços de terceiros escolhidos ou acionados pelo usuário, entre eles servidores DNS públicos ou privados, incluindo DNS over HTTPS, listas de bloqueio baixadas de endereços informados pelo usuário, a Google Play Store e serviços do sistema Android, além de aplicativos instalados no dispositivo cujas consultas DNS são filtradas.</p>
+        <p>Esses terceiros possuem termos de uso e políticas de privacidade próprios, pelos quais o desenvolvedor não responde. A escolha do servidor DNS e a importação de listas são decisões exclusivas do usuário, que deve verificar a idoneidade, a disponibilidade e as condições de privacidade de cada provedor.</p>
 
-  <section class="doc" id="terceiros">
-    <h2><span class="num">8.</span>Serviços e conteúdos de terceiros</h2>
-    <p>O Aplicativo pode interagir com serviços de terceiros escolhidos ou acionados pelo Usuário, entre eles:</p>
-    <ul>
-      <li><strong>servidores DNS</strong> (por exemplo, Cloudflare, Google Public DNS e Quad9), incluindo DNS over HTTPS;</li>
-      <li><strong>listas de bloqueio</strong> baixadas de URLs informadas pelo Usuário;</li>
-      <li><strong>Google Play Store</strong> e serviços do sistema Android;</li>
-      <li>aplicativos instalados no dispositivo cujas consultas DNS são filtradas.</li>
-    </ul>
-    <p>Esses terceiros possuem termos de uso e políticas de privacidade próprios, pelos quais o Desenvolvedor não responde. A escolha do servidor DNS e a importação de listas são decisões exclusivas do Usuário, que deve verificar a idoneidade, a disponibilidade e as condições de privacidade de cada provedor.</p>
-  </section>
+        <h3>10. Propriedade intelectual</h3>
+        <p>O aplicativo, incluindo código-fonte, identidade visual, nome, logotipo, layout, textos, ícones e demais elementos, é protegido por direitos autorais e demais normas de propriedade intelectual, sendo de titularidade do desenvolvedor ou de seus licenciantes.</p>
+        <p>As listas de bloqueio e demais conteúdos de terceiros pertencem aos seus respectivos titulares e são utilizados conforme suas licenças. Marcas de terceiros mencionadas pertencem aos seus respectivos proprietários e são citadas apenas para fins descritivos.</p>
 
-  <section class="doc" id="propriedade">
-    <h2><span class="num">9.</span>Propriedade intelectual</h2>
-    <p>O Aplicativo, incluindo código-fonte, identidade visual, nome, logotipo, layout, textos, ícones e demais elementos, é protegido por direitos autorais e demais normas de propriedade intelectual, sendo de titularidade do Desenvolvedor ou de seus licenciantes.</p>
-    <p>As listas de bloqueio e demais conteúdos de terceiros pertencem aos seus respectivos titulares e são utilizados conforme suas licenças. Marcas de terceiros mencionadas pertencem aos seus respectivos proprietários e são citadas apenas para fins descritivos.</p>
-  </section>
+        <h3>11. Dados pessoais e papéis previstos na LGPD</h3>
+        <p>O DNS Guard foi projetado para funcionar localmente no dispositivo. Não há conta de usuário, cadastro, login, backend obrigatório, analytics, telemetria ou rastreamento mantido pelo desenvolvedor. O desenvolvedor não vende, não aluga e não compartilha dados pessoais.</p>
+        <p>Quanto aos dados gerados e armazenados no dispositivo, o usuário é quem decide o que manter, exportar ou apagar. O desenvolvedor não tem acesso a esses registros e não atua como controlador desses dados. Eventual tratamento centralizado somente ocorreria se o usuário enviasse dados voluntariamente por canal oficial, hipótese em que o desenvolvedor atuaria como controlador apenas em relação ao que fosse efetivamente recebido.</p>
+        <p>O tratamento observa os princípios da finalidade, adequação, necessidade, transparência, segurança, prevenção, não discriminação e responsabilização previstos na Lei nº 13.709/2018 (LGPD), com minimização de dados.</p>
 
-  <!-- ========================= POLÍTICA DE PRIVACIDADE ========================= -->
-  <section class="doc" id="privacidade">
-    <h2><span class="num">10.</span>Política de Privacidade</h2>
-    <p>Esta Política descreve como o DNS Guard trata dados pessoais, em conformidade com a <strong>Lei Geral de Proteção de Dados Pessoais (Lei nº 13.709/2018 — LGPD)</strong>, com o <strong>Marco Civil da Internet (Lei nº 12.965/2014)</strong> e com as diretrizes da Autoridade Nacional de Proteção de Dados (ANPD).</p>
-    <p><strong>Princípio central:</strong> o DNS Guard foi projetado para funcionar <strong>localmente no seu dispositivo</strong>. O Desenvolvedor <strong>não possui conta de usuário, backend, cadastro, login, analytics, telemetria ou rastreamento</strong>. Não vendemos, alugamos ou compartilhamos dados pessoais.</p>
-    <p>O Desenvolvedor atua como <strong>controlador</strong> apenas em relação aos dados que eventualmente receba diretamente do Usuário (por exemplo, ao responder a um e-mail de suporte). Quanto aos dados gerados e armazenados no dispositivo, o Usuário é quem decide o que manter, exportar ou apagar.</p>
-  </section>
+        <h3>12. Dados tratados localmente</h3>
+        <p>Todo o tratamento abaixo ocorre no próprio dispositivo, sob o controle do usuário:</p>
+        <ul>
+            <li><strong>histórico de consultas DNS:</strong> domínio consultado, horário, status, tipo de registro e resultados de filtragem, para exibir dashboard, atividade e diagnóstico;</li>
+            <li><strong>métricas agregadas:</strong> contadores de consultas, bloqueios, cache e latência, para gráficos e indicadores;</li>
+            <li><strong>configurações:</strong> servidor DNS, listas, exceções, tema e preferências de histórico, para funcionamento e personalização;</li>
+            <li><strong>listas e regras:</strong> endereços importados e domínios bloqueados ou permitidos, para filtragem DNS;</li>
+            <li><strong>diagnósticos:</strong> resultados de testes de rede e DNS executados pelo próprio usuário, para solução de problemas.</li>
+        </ul>
+        <p>O histórico é opcional, limitado por padrão a 5.000 (cinco mil) entradas e 7 (sete) dias, e pode ser desativado ou apagado nas configurações. O usuário pode limpar os dados do aplicativo a qualquer momento pelas configurações do Android ou desinstalando-o. Domínios consultados podem revelar hábitos, interesses ou condições pessoais; por isso, permanecem apenas no dispositivo, com retenção curta e controle do usuário.</p>
+        <div class="notice">
+            <p>O desenvolvedor não coleta, não recebe e não tem acesso ao histórico de consultas DNS, às configurações, às listas ou aos diagnósticos armazenados no dispositivo.</p>
+        </div>
 
-  <section class="doc" id="dados">
-    <h2><span class="num">11.</span>Quais dados o aplicativo trata</h2>
-    <p>Todo o tratamento abaixo ocorre <strong>no próprio dispositivo</strong>, sob o controle do Usuário:</p>
-    <table>
-      <thead>
-        <tr><th>Categoria</th><th>Exemplos</th><th>Finalidade</th><th>Onde fica</th></tr>
-      </thead>
-      <tbody>
-        <tr>
-          <td>Histórico de consultas DNS</td>
-          <td>domínio consultado, horário, status (permitido/bloqueado/cache), tipo de registro</td>
-          <td>exibir dashboard, atividade e diagnóstico</td>
-          <td>armazenamento local do app</td>
-        </tr>
-        <tr>
-          <td>Métricas agregadas</td>
-          <td>contadores de consultas, bloqueios, cache e latência</td>
-          <td>gráficos e indicadores</td>
-          <td>memória e armazenamento local</td>
-        </tr>
-        <tr>
-          <td>Configurações</td>
-          <td>servidor DNS, listas, allowlist, tema, preferências de histórico</td>
-          <td>funcionamento e personalização</td>
-          <td>armazenamento local do app</td>
-        </tr>
-        <tr>
-          <td>Listas e regras</td>
-          <td>URLs importadas, domínios bloqueados/permitidos</td>
-          <td>filtragem DNS</td>
-          <td>armazenamento local do app</td>
-        </tr>
-        <tr>
-          <td>Diagnósticos</td>
-          <td>resultados de testes de rede e DNS executados pelo Usuário</td>
-          <td>solução de problemas</td>
-          <td>armazenamento local / tela do app</td>
-        </tr>
-      </tbody>
-    </table>
-    <p><strong>Retenção padrão:</strong> o histórico é opcional, limitado por padrão a <strong>5.000 entradas</strong> e <strong>7 dias</strong>, e pode ser desativado ou apagado nas configurações. O Usuário pode limpar os dados do Aplicativo a qualquer momento pelas configurações do Android ou desinstalando-o.</p>
-    <div class="callout">
-      Os domínios consultados podem, em conjunto, revelar hábitos, interesses ou condições pessoais. Por isso, o histórico fica apenas no dispositivo, com retenção curta e controle do Usuário. O Desenvolvedor não tem acesso a esses registros.
-    </div>
-  </section>
+        <h3>13. O que não é coletado</h3>
+        <p>O DNS Guard não possui conta, cadastro ou login, não coleta dados pessoais para o desenvolvedor, não utiliza analytics, telemetria, rastreamento, relatórios de falha ou SDKs de publicidade, não vende ou compartilha dados e não acessa contatos, fotos, localização, câmera ou microfone.</p>
+        <p>O aplicativo não lê o conteúdo de outros aplicativos, não descriptografa HTTPS, não inspeciona tráfego e não envia o histórico DNS para servidores do desenvolvedor. Se o aplicativo for obtido pela Google Play Store, a Google poderá tratar dados conforme a política de privacidade dela, inclusive informações de instalação, compras e diagnósticos da loja, em tratamento independente e não controlado pelo desenvolvedor.</p>
 
-  <section class="doc" id="nao-coletamos">
-    <h2><span class="num">12.</span>O que não coletamos</h2>
-    <table>
-      <thead><tr><th>Prática</th><th>Situação</th></tr></thead>
-      <tbody>
-        <tr><td>Conta, cadastro ou login</td><td class="no">Não</td></tr>
-        <tr><td>Coleta de dados pelo Desenvolvedor</td><td class="no">Não</td></tr>
-        <tr><td>Analytics, telemetria ou rastreamento</td><td class="no">Não</td></tr>
-        <tr><td>Relatórios de falha (crash reporting)</td><td class="no">Não</td></tr>
-        <tr><td>Publicidade ou SDKs de anúncios</td><td class="no">Não</td></tr>
-        <tr><td>Venda, aluguel ou compartilhamento de dados</td><td class="no">Não</td></tr>
-        <tr><td>Acesso a contatos, fotos, localização, câmera ou microfone</td><td class="no">Não</td></tr>
-        <tr><td>Leitura do conteúdo de outros aplicativos</td><td class="no">Não</td></tr>
-        <tr><td>Descriptografia de HTTPS ou inspeção de tráfego</td><td class="no">Não</td></tr>
-        <tr><td>Envio do histórico DNS para servidores do Desenvolvedor</td><td class="no">Não</td></tr>
-        <tr><td>Armazenamento local do histórico e das configurações</td><td class="yes">Sim (no dispositivo)</td></tr>
-      </tbody>
-    </table>
-    <p>Se o Aplicativo for obtido pela Google Play Store, a Google poderá tratar dados conforme a política de privacidade dela, inclusive informações de instalação, compras e diagnósticos da loja. Esse tratamento é independente e não é controlado pelo Desenvolvedor.</p>
-  </section>
+        <h3>14. Permissão de VPN e notificações</h3>
+        <p>Para filtrar consultas DNS, o aplicativo solicita autorização para criar uma VPN local por meio da API <code>VpnService</code> do Android. Essa autorização é concedida pelo próprio sistema e pode ser revogada a qualquer momento nas configurações do Android.</p>
+        <p>A VPN criada pelo DNS Guard é local: não há servidor VPN remoto do desenvolvedor e o tráfego comum do dispositivo não é enviado a ele. A VPN restringe-se às rotas necessárias para interceptar consultas DNS e não descriptografa nem inspeciona o conteúdo do tráfego HTTPS. O serviço em primeiro plano exibe uma notificação persistente exigida pelo Android para indicar que a proteção está ativa. A permissão de notificações é opcional e usada apenas para informar o estado do serviço.</p>
+        <p>Ao ativar a VPN, o usuário compreende que as consultas DNS permitidas serão encaminhadas ao servidor DNS por ele configurado, o qual pode registrar essas consultas conforme sua própria política.</p>
 
-  <section class="doc" id="vpn">
-    <h2><span class="num">13.</span>Permissão de VPN e notificações</h2>
-    <p>Para filtrar consultas DNS, o Aplicativo solicita autorização para criar uma <strong>VPN local</strong> por meio da API <code>VpnService</code> do Android. Essa autorização é concedida pelo próprio sistema e pode ser revogada a qualquer momento nas configurações do Android.</p>
-    <ul>
-      <li>A VPN criada pelo DNS Guard é <strong>local</strong>: não há servidor VPN remoto do Desenvolvedor e o tráfego comum do dispositivo não é enviado a nós.</li>
-      <li>A VPN restringe-se às rotas necessárias para interceptar consultas DNS; o Aplicativo não descriptografa nem inspeciona o conteúdo do tráfego HTTPS.</li>
-      <li>O serviço em primeiro plano exibe uma <strong>notificação persistente</strong>, exigida pelo Android para indicar que a proteção está ativa.</li>
-      <li>A permissão de notificações é opcional e usada apenas para informar o estado do serviço; negá-la não impede o funcionamento da filtragem, mas pode limitar avisos.</li>
-    </ul>
-    <p>Ao ativar a VPN, o Usuário compreende que as consultas DNS permitidas serão encaminhadas ao servidor DNS por ele configurado, o qual pode registrar essas consultas conforme sua própria política.</p>
-  </section>
+        <h3>15. Finalidades, compartilhamento e transferência internacional</h3>
+        <p>O desenvolvedor não compartilha, não vende e não aluga dados pessoais, e não há transferência de dados do aplicativo para servidores do desenvolvedor. As finalidades do tratamento local são exclusivamente o funcionamento do filtro DNS, a exibição de informações ao usuário e a personalização por ele escolhida.</p>
+        <p>As consultas DNS permitidas são enviadas ao servidor DNS escolhido pelo usuário, que pode estar localizado no Brasil ou no exterior. Provedores como Cloudflare, Google e Quad9 possuem políticas próprias e podem realizar transferência internacional de dados. Essa decisão e essa relação são do usuário com o provedor escolhido. Caso o usuário importe listas por endereço, o aplicativo fará requisição diretamente ao endereço informado, ficando o servidor de origem sujeito à sua própria política.</p>
 
-  <section class="doc" id="lgpd">
-    <h2><span class="num">14.</span>LGPD: bases legais, finalidades e direitos</h2>
-    <h3>14.1 Bases legais</h3>
-    <p>Quando houver tratamento de dados pessoais pelo Desenvolvedor, ele se dará com base em:</p>
-    <ul>
-      <li><strong>consentimento</strong> do titular (art. 7º, I), para comunicações e solicitações de suporte;</li>
-      <li><strong>execução de contrato</strong> ou procedimentos preliminares (art. 7º, V), quando aplicável;</li>
-      <li><strong>cumprimento de obrigação legal ou regulatória</strong> (art. 7º, II);</li>
-      <li><strong>legítimo interesse</strong> (art. 7º, IX), limitado ao necessário para segurança, prevenção a fraudes e exercício regular de direitos, sempre com respeito às expectativas e liberdades do titular.</li>
-    </ul>
-    <p>O tratamento local no dispositivo é realizado sob a responsabilidade e o controle do próprio Usuário, que decide ativar ou não o histórico, escolher o servidor DNS e importar listas.</p>
+        <h3>16. Segurança e incidentes</h3>
+        <p>São adotadas medidas técnicas e administrativas razoáveis para proteger eventuais dados sob controle do desenvolvedor. No dispositivo, a segurança depende das proteções do Android, do bloqueio de tela, da criptografia do aparelho e dos cuidados do usuário. Recomenda-se manter o Android e o aplicativo atualizados, utilizar bloqueio de tela e criptografia, conceder a permissão de VPN apenas ao DNS Guard e a aplicativos confiáveis, revisar periodicamente as listas importadas e apagar o histórico ou desinstalar o aplicativo antes de vender, doar ou descartar o dispositivo.</p>
+        <p>Nenhum sistema é absolutamente seguro. Em caso de incidente que possa acarretar risco ou dano relevante aos titulares, serão adotadas as providências cabíveis e realizadas as comunicações exigidas pela legislação e pela Autoridade Nacional de Proteção de Dados, quando aplicável.</p>
 
-    <h3>14.2 Princípios e minimização</h3>
-    <p>O Aplicativo observa os princípios da finalidade, adequação, necessidade, transparência, segurança, prevenção, não discriminação e responsabilização (art. 6º da LGPD). O Desenvolvedor adota a <strong>minimização de dados</strong>: não solicita dados que não sejam indispensáveis ao funcionamento local.</p>
+        <h3>17. Direitos dos titulares</h3>
+        <p>Nos termos da LGPD e conforme a base legal aplicável, o titular poderá solicitar confirmação de tratamento, acesso, correção, anonimização, bloqueio, eliminação, portabilidade, informações sobre compartilhamento, revogação de consentimento e outros direitos previstos em lei, incluindo os direitos do art. 18 da LGPD.</p>
+        <p>Como o aplicativo não mantém dados em servidores do desenvolvedor, a maior parte desses direitos é exercida diretamente no dispositivo, nas configurações do aplicativo ou do Android, como limpar histórico, desativar o histórico, limpar os dados do aplicativo e desinstalá-lo. O titular também pode apresentar reclamação à Autoridade Nacional de Proteção de Dados (ANPD), por meio dos canais oficiais em <a href="https://www.gov.br/anpd" rel="noopener noreferrer" target="_blank">www.gov.br/anpd</a>.</p>
 
-    <h3>14.3 Direitos do titular (art. 18 da LGPD)</h3>
-    <p>O Usuário pode exercer, a qualquer momento, os seguintes direitos:</p>
-    <ul>
-      <li>confirmação da existência de tratamento;</li>
-      <li>acesso aos dados;</li>
-      <li>correção de dados incompletos, inexatos ou desatualizados;</li>
-      <li>anonimização, bloqueio ou eliminação de dados desnecessários, excessivos ou tratados em desconformidade;</li>
-      <li>portabilidade, quando aplicável;</li>
-      <li>eliminação dos dados tratados com consentimento;</li>
-      <li>informação sobre compartilhamento de dados;</li>
-      <li>informação sobre a possibilidade de não consentir e suas consequências;</li>
-      <li>revogação do consentimento;</li>
-      <li>oposição a tratamento realizado com fundamento em hipótese diversa do consentimento, em caso de descumprimento da LGPD;</li>
-      <li>peticionamento perante a ANPD.</li>
-    </ul>
-    <p>Como o Aplicativo não mantém dados em servidores do Desenvolvedor, a maior parte desses direitos é exercida <strong>diretamente no dispositivo</strong>, pelas configurações do Aplicativo ou do Android (limpar histórico, desativar histórico, limpar dados do app, desinstalar). Para dados eventualmente recebidos por e-mail, a solicitação pode ser enviada para <strong>[E-MAIL DE CONTATO]</strong>, com resposta em até <strong>15 (quinze) dias</strong>, prorrogáveis mediante justificativa.</p>
-    <p>O titular também pode apresentar reclamação à <strong>Autoridade Nacional de Proteção de Dados (ANPD)</strong>, por meio dos canais oficiais em <a href="https://www.gov.br/anpd" rel="noopener noreferrer" target="_blank">www.gov.br/anpd</a>.</p>
-  </section>
+        <h3>18. Retenção e eliminação</h3>
+        <p>Dados locais permanecem no dispositivo até serem apagados pelo usuário, até o limite de retenção configurado ou até a desinstalação. Ao desinstalar o aplicativo, os dados armazenados internamente são removidos pelo sistema Android, ressalvadas cópias de segurança do próprio dispositivo que o usuário tenha configurado.</p>
+        <p>A exclusão de dados não deve ser interpretada como eliminação imediata e absoluta de toda informação quando houver obrigação legal de guarda, necessidade de prova ou risco de fraude. Nessas hipóteses, o acesso e o uso serão limitados à finalidade que justificou a conservação, observada a legislação aplicável.</p>
 
-  <section class="doc" id="seguranca">
-    <h2><span class="num">15.</span>Segurança, retenção e eliminação</h2>
-    <p>O Desenvolvedor adota medidas técnicas e administrativas razoáveis para proteger eventuais dados sob seu controle, incluindo acesso restrito, uso de conexões seguras e descarte adequado. Contudo, nenhum sistema é absolutamente seguro, e o Desenvolvedor não pode garantir segurança absoluta.</p>
-    <p>No dispositivo, a segurança depende das proteções do Android, do bloqueio de tela, da criptografia do aparelho e dos cuidados do Usuário. Recomenda-se:</p>
-    <ul>
-      <li>manter o Android e o Aplicativo atualizados;</li>
-      <li>utilizar bloqueio de tela e criptografia do dispositivo;</li>
-      <li>conceder a permissão de VPN apenas ao DNS Guard e a aplicativos confiáveis;</li>
-      <li>revisar periodicamente as listas importadas e as permissões concedidas;</li>
-      <li>apagar o histórico ou desinstalar o Aplicativo antes de vender, doar ou descartar o dispositivo.</li>
-    </ul>
-    <p><strong>Retenção:</strong> dados locais permanecem no dispositivo até serem apagados pelo Usuário, até o limite de retenção configurado ou até a desinstalação. Dados recebidos por e-mail são mantidos apenas pelo tempo necessário à atendimento da solicitação e ao cumprimento de obrigações legais, sendo eliminados ou anonimizados depois.</p>
-    <p><strong>Eliminação:</strong> ao desinstalar o Aplicativo, os dados armazenados internamente são removidos pelo sistema Android, ressalvadas cópias de segurança do próprio dispositivo que o Usuário tenha configurado.</p>
-    <h3>15.1 Incidentes de segurança</h3>
-    <p>Na hipótese de incidente de segurança que possa acarretar risco ou dano relevante aos titulares, o Desenvolvedor comunicará os titulares afetados e a ANPD, nos termos do art. 48 da LGPD, adotando as medidas de contenção e mitigação cabíveis.</p>
-  </section>
+        <h3>19. Crianças e adolescentes</h3>
+        <p>O aplicativo não é direcionado a crianças menores de 13 (treze) anos e não coleta intencionalmente dados de crianças. Adolescentes entre 13 e 18 anos devem utilizá-lo com autorização e supervisão dos responsáveis legais, nos termos do art. 14 da LGPD e do Estatuto da Criança e do Adolescente (Lei nº 8.069/1990). Como não há coleta centralizada, a exclusão de dados locais pode ser feita diretamente no dispositivo.</p>
 
-  <section class="doc" id="compartilhamento">
-    <h2><span class="num">16.</span>Compartilhamento e transferência internacional</h2>
-    <p>O Desenvolvedor <strong>não compartilha, não vende e não aluga</strong> dados pessoais. Não há transferência de dados do Aplicativo para servidores do Desenvolvedor.</p>
-    <p>Entretanto, ao utilizar a filtragem, as consultas DNS permitidas são enviadas ao <strong>servidor DNS escolhido pelo Usuário</strong>, que pode estar localizado no Brasil ou no exterior. Provedores como Cloudflare, Google e Quad9 possuem políticas próprias e podem realizar transferência internacional de dados. Essa decisão e essa relação são do Usuário com o provedor escolhido.</p>
-    <p>Caso o Usuário importe listas por URL, o Aplicativo fará requisição diretamente ao endereço informado, ficando o servidor de origem sujeito à sua própria política. O Usuário deve importar apenas listas de fontes confiáveis.</p>
-    <p>Eventuais dados enviados voluntariamente por e-mail de suporte são tratados apenas para responder à solicitação e podem transitar por provedores de e-mail, sujeitos às políticas desses provedores.</p>
-  </section>
+        <h3>20. Alterações destes termos</h3>
+        <p>Estes termos poderão ser atualizados para refletir mudanças legais, técnicas ou funcionais. A versão vigente ficará disponível nesta página, com indicação da data de atualização. Alterações relevantes poderão ser comunicadas no aplicativo ou na página da Google Play Store. O uso continuado após a publicação da nova versão implica concordância com os termos atualizados. Se o usuário não concordar, deverá cessar o uso e desinstalar o aplicativo.</p>
 
-  <section class="doc" id="menores">
-    <h2><span class="num">17.</span>Crianças e adolescentes</h2>
-    <p>O Aplicativo não é direcionado a crianças menores de 13 (treze) anos e não coleta intencionalmente dados de crianças. Adolescentes entre 13 e 18 anos devem utilizá-lo com autorização e supervisão dos responsáveis legais, nos termos do art. 14 da LGPD e do Estatuto da Criança e do Adolescente (Lei nº 8.069/1990).</p>
-    <p>Caso um responsável identifique uso indevido por criança, poderá entrar em contato para que as medidas cabíveis sejam adotadas. Como não há coleta centralizada, a exclusão de dados locais pode ser feita diretamente no dispositivo.</p>
-  </section>
+        <h3>21. Legislação aplicável e disposições finais</h3>
+        <p>Estes termos são regidos pelas leis brasileiras, em especial pela Lei nº 13.709/2018 (LGPD), Lei nº 12.965/2014 (Marco Civil da Internet), Lei nº 8.078/1990 (Código de Defesa do Consumidor) e Lei nº 9.610/1998 (Direitos Autorais), sem prejuízo dos direitos obrigatórios assegurados ao consumidor e aos titulares de dados.</p>
+        <p>Eventuais controvérsias serão resolvidas, preferencialmente, por meio de boa-fé e composição amigável. Não havendo composição, fica eleito o foro do domicílio do usuário consumidor, quando aplicável a legislação consumerista, ou o foro da comarca do desenvolvedor nos demais casos. Se qualquer disposição for considerada inválida, as demais permanecerão válidas. A tolerância a eventual descumprimento não representa renúncia de direito.</p>
 
-  <section class="doc" id="alteracoes">
-    <h2><span class="num">18.</span>Alterações destes documentos</h2>
-    <p>O Desenvolvedor pode atualizar estes Termos e esta Política a qualquer momento, para refletir mudanças no Aplicativo, na legislação ou em práticas de mercado. A versão vigente será sempre publicada nesta página, com indicação de data de vigência.</p>
-    <p>Alterações relevantes poderão ser comunicadas no Aplicativo ou na página da Google Play Store. O uso continuado após a publicação da nova versão implica concordância com os termos atualizados. Se o Usuário não concordar, deverá cessar o uso e desinstalar o Aplicativo.</p>
-    <p>Versão anterior poderá ser solicitada pelo canal de contato.</p>
-  </section>
+        <footer>
+            <p>&copy; <span id="current-year"></span> <span data-software-name></span>. Todos os direitos reservados.</p>
+        </footer>
+    </main>
 
-  <section class="doc" id="foro">
-    <h2><span class="num">19.</span>Legislação aplicável e foro</h2>
-    <p>Estes Termos são regidos pelas leis brasileiras, em especial pela Lei nº 13.709/2018 (LGPD), Lei nº 12.965/2014 (Marco Civil da Internet), Lei nº 8.078/1990 (Código de Defesa do Consumidor) e Lei nº 9.610/1998 (Direitos Autorais).</p>
-    <p>Eventuais controvérsias serão resolvidas, preferencialmente, por meio de contato direto e boa-fé. Não havendo composição, fica eleito o foro do <strong>domicílio do Usuário consumidor</strong>, quando aplicável a legislação consumerista, ou o foro de <strong>[CIDADE/UF]</strong> nos demais casos, com renúncia a qualquer outro, por mais privilegiado que seja.</p>
-    <p>A eventual tolerância quanto ao descumprimento de qualquer disposição não constitui renúncia ou novação.</p>
-  </section>
-
-  <section class="doc" id="contato">
-    <h2><span class="num">20.</span>Contato</h2>
-    <p>Para dúvidas, suporte, solicitações relacionadas à LGPD ou exercício de direitos, utilize o canal abaixo:</p>
-    <ul>
-      <li><strong>Desenvolvedor:</strong> [NOME COMPLETO OU RAZÃO SOCIAL]</li>
-      <li><strong>E-mail:</strong> [E-MAIL DE CONTATO]</li>
-      <li><strong>Encarregado de dados (DPO):</strong> [NOME DO ENCARREGADO OU “o próprio Desenvolvedor”] — [E-MAIL DE CONTATO]</li>
-      <li><strong>Endereço:</strong> [CIDADE/UF]</li>
-    </ul>
-    <p>Responderemos em até 15 (quinze) dias, salvo prazo legal diverso.</p>
-    <div class="top"><a href="#topo">↑ Voltar ao topo</a></div>
-  </section>
-
-</div>
-
-<footer>
-  <p><strong>DNS Guard</strong> — Termos de Uso e Política de Privacidade · Versão 1.0 · Vigência: 12/12/2026</p>
-  <p>Este documento é disponibilizado em página pública para atender aos requisitos da Google Play Store e à Lei Geral de Proteção de Dados (LGPD).</p>
-</footer>
-
+    <script>
+        const SOFTWARE_NAME = 'DNS Guard';
+        document.querySelectorAll('[data-software-label]').forEach((element) => {
+            element.textContent = SOFTWARE_NAME;
+        });
+        document.querySelectorAll('[data-software-name]').forEach((element) => {
+            element.textContent = SOFTWARE_NAME;
+        });
+        document.getElementById('current-year').textContent = new Date().getFullYear();
+    </script>
 </body>
+
 </html>
